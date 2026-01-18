@@ -1,0 +1,32 @@
+header {
+  display: flex;
+  padding-inline: 16px;
+  padding-block: 8px;
+  background-color: rgb(110, 110, 110);
+  color: white;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  font-size: 1.5rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+li {
+  list-style: none;
+}
+
+li:hover {
+  color: aqua;
+  cursor: pointer;
+}
+
+.title:hover {
+  color: aqua;
+  cursor: pointer;
+}
